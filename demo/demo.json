@@ -1,0 +1,279 @@
+{
+  "skeleton": {
+    "hash": "spine-preview-demo",
+    "spine": "3.8.99",
+    "x": -120,
+    "y": -120,
+    "width": 240,
+    "height": 240
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "body",
+      "parent": "root"
+    },
+    {
+      "name": "starOrbit",
+      "parent": "body"
+    },
+    {
+      "name": "star",
+      "parent": "starOrbit",
+      "x": 74,
+      "y": 58
+    }
+  ],
+  "slots": [
+    {
+      "name": "body",
+      "bone": "body",
+      "attachment": "body"
+    },
+    {
+      "name": "star",
+      "bone": "star",
+      "attachment": "star"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "body": {
+          "body": {
+            "path": "body",
+            "x": 0,
+            "y": 0,
+            "width": 160,
+            "height": 160
+          }
+        },
+        "star": {
+          "star": {
+            "path": "star",
+            "x": 0,
+            "y": 0,
+            "width": 64,
+            "height": 64
+          }
+        }
+      }
+    },
+    {
+      "name": "night",
+      "attachments": {
+        "body": {
+          "body": {
+            "path": "body_night",
+            "x": 0,
+            "y": 0,
+            "width": 160,
+            "height": 160
+          }
+        },
+        "star": {
+          "star": {
+            "path": "star_night",
+            "x": 0,
+            "y": 0,
+            "width": 64,
+            "height": 64
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "idle": {
+      "bones": {
+        "body": {
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1
+            },
+            {
+              "time": 1,
+              "x": 1.035,
+              "y": 0.975
+            },
+            {
+              "time": 2,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "starOrbit": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 1,
+              "angle": 9
+            },
+            {
+              "time": 2,
+              "angle": 0
+            }
+          ]
+        },
+        "star": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.7,
+              "angle": -18
+            },
+            {
+              "time": 1.4,
+              "angle": 10
+            },
+            {
+              "time": 2,
+              "angle": 0
+            }
+          ]
+        }
+      }
+    },
+    "bounce": {
+      "bones": {
+        "body": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.35,
+              "x": 0,
+              "y": -34
+            },
+            {
+              "time": 0.7,
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1
+            },
+            {
+              "time": 0.1,
+              "x": 0.95,
+              "y": 1.05
+            },
+            {
+              "time": 0.35,
+              "x": 1.02,
+              "y": 0.98
+            },
+            {
+              "time": 0.58,
+              "x": 0.96,
+              "y": 1.04
+            },
+            {
+              "time": 0.7,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "starOrbit": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.35,
+              "angle": -20
+            },
+            {
+              "time": 0.7,
+              "angle": 0
+            }
+          ]
+        },
+        "star": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.35,
+              "angle": 42
+            },
+            {
+              "time": 0.7,
+              "angle": 0
+            }
+          ]
+        }
+      }
+    },
+    "spin": {
+      "bones": {
+        "starOrbit": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 1.6,
+              "angle": 360
+            }
+          ]
+        },
+        "star": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 1.6,
+              "angle": 360
+            }
+          ]
+        },
+        "body": {
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1
+            },
+            {
+              "time": 0.8,
+              "x": 1.02,
+              "y": 0.98
+            },
+            {
+              "time": 1.6,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        }
+      }
+    }
+  }
+}
